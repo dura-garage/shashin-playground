@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
-import { AnimatePresence, motion } from 'framer-motion';
-import { ArrowLeft, ArrowRight, BookOpen, Check, ChevronRight, CircleHelp, Flame, Home, Languages, Medal, Pause, Play, RotateCcw, Settings2, Sparkles, Star, Trophy, Volume2, X } from 'lucide-react';
+import { motion } from 'framer-motion';
+import { ArrowLeft, ArrowRight, ArrowUpRight, BookOpen, Check, CircleHelp, Flame, Home, Languages, Settings2, Sparkles, Star, Trophy, X } from 'lucide-react';
 import { subjects, type Subject } from './data';
 
 type Progress = { points:number; completed:string[]; streak:number; };
